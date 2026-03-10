@@ -1,0 +1,117 @@
+{
+  "users": [
+    {
+      "id": "agent_001",
+      "name": "LLP Agent PU-010",
+      "agentId": "LLP-PU010-01",
+      "password": "demo123",
+      "role": "approver",
+      "party": "LLP",
+      "pollingUnitCode": "PU-010",
+      "lga": "Nnewi South"
+    },
+    {
+      "id": "agent_002",
+      "name": "NNP Agent PU-010",
+      "agentId": "NNP-PU010-01",
+      "password": "demo123",
+      "role": "approver",
+      "party": "NNP",
+      "pollingUnitCode": "PU-010",
+      "lga": "Nnewi South"
+    },
+    {
+      "id": "agent_003",
+      "name": "DCD Agent PU-010",
+      "agentId": "DCD-PU010-01",
+      "password": "demo123",
+      "role": "approver",
+      "party": "DCD",
+      "pollingUnitCode": "PU-010",
+      "lga": "Nnewi South"
+    },
+    {
+      "id": "agent_004",
+      "name": "LLP Agent PU-011",
+      "agentId": "LLP-PU011-01",
+      "password": "demo123",
+      "role": "approver",
+      "party": "LLP",
+      "pollingUnitCode": "PU-011",
+      "lga": "Nnewi South"
+    },
+    {
+      "id": "agent_005",
+      "name": "NNP Agent PU-011",
+      "agentId": "NNP-PU011-01",
+      "password": "demo123",
+      "role": "approver",
+      "party": "NNP",
+      "pollingUnitCode": "PU-011",
+      "lga": "Nnewi South"
+    },
+    {
+      "id": "agent_006",
+      "name": "DCD Agent PU-011",
+      "agentId": "DCD-PU011-01",
+      "password": "demo123",
+      "role": "approver",
+      "party": "DCD",
+      "pollingUnitCode": "PU-011",
+      "lga": "Nnewi South"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub_1773185013684",
+      "pollingUnitCode": "PU-010",
+      "lga": "Nnewi South",
+      "totalAccreditedVoters": 500,
+      "totalRejectedVotes": 0,
+      "totalValidVotes": 500,
+      "totalVotesCast": 500,
+      "candidateCount": 4,
+      "votesByParty": {
+        "LLP": 300,
+        "NNP": 50,
+        "DCD": 50,
+        "PPP": 100
+      },
+      "recordHash": "bcf971924a408757d054ad217b4abe29e0286f75b512bd832ee096b761fb8cb1",
+      "submittedBy": "INEC Official",
+      "createdAt": "2026-03-10T23:23:33.684Z",
+      "approvalTasks": [
+        {
+          "taskId": "task_1773185013684_agent_001",
+          "approverId": "agent_001",
+          "approverName": "LLP Agent PU-010",
+          "agentId": "LLP-PU010-01",
+          "party": "LLP",
+          "pollingUnitCode": "PU-010",
+          "status": "approved",
+          "actedAt": "2026-03-10T23:25:58.518Z"
+        },
+        {
+          "taskId": "task_1773185013684_agent_002",
+          "approverId": "agent_002",
+          "approverName": "NNP Agent PU-010",
+          "agentId": "NNP-PU010-01",
+          "party": "NNP",
+          "pollingUnitCode": "PU-010",
+          "status": "approved",
+          "actedAt": "2026-03-10T23:30:45.465Z"
+        },
+        {
+          "taskId": "task_1773185013684_agent_003",
+          "approverId": "agent_003",
+          "approverName": "DCD Agent PU-010",
+          "agentId": "DCD-PU010-01",
+          "party": "DCD",
+          "pollingUnitCode": "PU-010",
+          "status": "approved",
+          "actedAt": "2026-03-10T23:33:05.007Z"
+        }
+      ]
+    }
+  ]
+}
